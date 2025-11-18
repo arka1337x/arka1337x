@@ -54,12 +54,11 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
     </td>
     <td width="50%">
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/CuteXploit">
-          <img align="center" src="https://streak-stats.demolab.com/?user=CuteXploit&theme=nightowl
-  " alt="Streak Stats">
-        </a>
-      </p>
+<p align="center">
+  <a href="https://github.com/CuteXploit">
+    <img align="center" src="https://streak-stats.demolab.com/?user=CuteXploit&theme=nightowl" alt="Streak Stats">
+  </a>
+</p>
     </td>
   </tr>
   <tr>
