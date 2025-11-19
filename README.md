@@ -63,12 +63,12 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
   </tr>
   <tr>
     <td width="50%">
-      <h3 align="center"><strong>Latest Projects</strong></h3>
+      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
 <p align="center">
-  <a href="https://github.com/CuteXploit">
-    <img src="https://github-readme-stats.vercel.app/api?username=CuteXploit&show_icons=true&theme=nightowl" />
+  <a href="https://github.com/CuteXploit/resetcp">
+    <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=CuteXploit&repo=resetcp&theme=nightowl&show_owner=true&cache_seconds=30" alt="resetcp Project">
   </a>
-</p>
+  </p>
     </td>
     <td width="50%">
       <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
