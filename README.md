@@ -1,6 +1,6 @@
 <!-- Night Owl image --> 
 <div>
-  <img align="right" width="40%" src="https://i.pinimg.com/originals/48/ca/4d/48ca4d2fa3cdc494668fd73c93e85ba9.gif">
+  <img align="right" width="35%" src="https://i.pinimg.com/originals/48/ca/4d/48ca4d2fa3cdc494668fd73c93e85ba9.gif">
 </div>
 <!-- Header Name -->
 <h1 id="-ɪᴍ-cx0r4"><img src="https://emojis.slackmojis.com/emojis/images/1531849430/4246/blob-sunglasses.gif?1531849430" width="30"> ɪ’ᴍ ᴄx0ʀ4.</h1>
