@@ -31,52 +31,57 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </p>
 <br>
 
+<!--Trophies Section-->    
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
-  <a href="https://github.com/CuteXploit/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=CuteXploit&row=2&column=6&margin-w=20&margin-h=20&theme=darkhub" alt="GitHub Trophies">
+  <a href="https://github.com/CuteXploit">
+    <img src="https://github-profile-trophy.vercel.app/?username=CuteXploit&theme=darkhub&row=2&column=6&margin-w=20&margin-h=20" alt="GitHub Trophies">
   </a>
 </p>
 
+<!--Github stats Table--> 
 <h2 align="center">📊 Gɪᴛʜᴜʙ Sᴛᴀᴛs 📊</h2>
 <table width="100%">
-  <tbody><tr>
-    <td width="50%">
-      <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/CuteXploit">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=CuteXploit&amp;count_private=true&amp;show_icons=true&amp;theme=nightowl" alt="GitHub Stats">
-        </a>
-      </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-<p align="center">
-  <a href="https://github.com/CuteXploit">
-    <img align="center" src="https://streak-stats.demolab.com/?user=CuteXploit&theme=nightowl" alt="Streak Stats">
-  </a>
-</p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-<p align="center">
-  <a href="https://github.com/CuteXploit/resetcp">
-    <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=CuteXploit&repo=resetcp&theme=nightowl&show_owner=true&cache_seconds=30" alt="resetcp Project">
-  </a>
-  </p>
-    </td>
-    <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
-      <p align="center">
-        <a href="https://github.com/CuteXploit">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=CuteXploit&amp;limit=3&amp;theme=nightowl&amp;show_owner=true&amp;combine_all_yearly_contributions=true" alt="Top Repo">
-        </a>
-      </p>
-    </td>
-  </tr>
-</tbody></table>
+  <tbody>
+    <tr>
+      <td width="50%">
+        <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
+        <p align="center">
+          <a href="https://github.com/CuteXploit">
+            <img align="center" src="https://github-readme-stats.vercel.app/api?username=CuteXploit&show_icons=true&theme=nightowl&count_private=true" alt="GitHub Stats">
+          </a>
+        </p>
+      </td>
+      <td width="50%">
+        <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
+        <p align="center">
+          <a href="https://github.com/CuteXploit">
+            <img align="center" src="https://streak-stats.demolab.com/?user=CuteXploit&theme=nightowl" alt="Streak Stats">
+          </a>
+        </p>
+      </td>
+    </tr>
+    <tr>
+      <td width="50%">
+        <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
+        <p align="center">
+          <!-- CATATAN: Pastikan repo 'resetcp' bersifat PUBLIC agar gambar di bawah ini muncul -->
+          <a href="https://github.com/CuteXploit/resetcp">
+            <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=CuteXploit&repo=resetcp&theme=nightowl&show_owner=true" alt="resetcp Project">
+          </a>
+        </p>
+      </td>
+      <td width="50%">
+        <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
+        <p align="center">
+          <a href="https://github.com/CuteXploit">
+            <img align="center" src="https://github-contributor-stats.vercel.app/api?username=CuteXploit&limit=3&theme=nightowl&show_owner=true&combine_all_yearly_contributions=true" alt="Top Repo">
+          </a>
+        </p>
+      </td>
+    </tr>
+  </tbody>
+</table>
 <br>
 
 <h2 align="center">📈 Cᴏɴɴᴇᴄᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
