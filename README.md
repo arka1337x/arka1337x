@@ -15,7 +15,7 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 <li>👾 Passionate in web exploitation, reconnaissance, and vulnerability analysis.</li>
 <li>🌑 Active in underground cyber communities, focusing on attack surface mapping.</li>
 <li>⚡ Currently sharpening automation, scripting, and OSINT capabilities.</li>
-<li>🛠 Tech stack: Python, Bash, Node.js, reconnaissance toolkit, fuzzers, RDBMS.</li>
+<li>🛠 Tech stack: Python, PHP, .NET, Go, C++, JavaScript, Bash, SQL.</li>
 <li>📡 Enjoy crafting custom tools and stress-testing environments (legally engineered scenarios).</li>
 <li>🕶 Motto: <em>“Break to understand, build to secure.”</em></li>
 </ul>
@@ -27,11 +27,18 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 
 <h2 align="center">Lᴀɴɢᴜᴀɢᴇs ᴀɴᴅ Tᴏᴏʟs</h2> 
 <p align="center">
-<img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> 
+  <!-- Languages -->
+  <img src="https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5"> 
   <img src="https://img.shields.io/badge/php-%23777BB4.svg?style=for-the-badge&logo=php&logoColor=white" alt="PHP"> 
   <img src="https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54" alt="Python"> 
   <img src="https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white" alt=".Net"> 
+  <img src="https://img.shields.io/badge/javascript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript">
+  <img src="https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white" alt="C++">
+  <img src="https://img.shields.io/badge/go-%2300ADD8.svg?style=for-the-badge&logo=go&logoColor=white" alt="Go">
   <br><br>
+  <!-- Tools & Environment -->
+  <img src="https://img.shields.io/badge/Shell_Script-%23121011.svg?style=for-the-badge&logo=gnu-bash&logoColor=white" alt="Shell Script">
+  <img src="https://img.shields.io/badge/mysql-%2300f.svg?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL">
   <img src="https://img.shields.io/badge/Windows%20Terminal-%234D4D4D.svg?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Windows Terminal"> 
   <img src="https://img.shields.io/badge/Burp_Suite-orange?style=for-the-badge&logo=burp-suite&logoColor=white" alt="Burp Suite">
   <img src="https://img.shields.io/badge/sqlmap-black?style=for-the-badge&logo=sqlite&logoColor=white" alt="sqlmap">
@@ -92,7 +99,7 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </div>
 <br>
 
-<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+<h2 align="center">🌟 Tʜᴏᴜɢʜ Ted ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 <p align="center">
     <img src="https://readme-daily-quotes.vercel.app/api?author=CX0R4&quote=i%20don%E2%80%99t%20break%20systems%E2%80%A6%20i%20just%20show%20them%20what%20fear%20feels%20like.&theme=dark&bg_color=011627&author_color=ffeb95">
 </p>
@@ -111,4 +118,4 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </p>
 <hr>
 <p>Credit: <a href="https://github.com/CuteXploit">Cx0r4</a></p>
-<p>Last Edited on: 18/11/2025</p>
+<p>Last Edited on: 05/06/2026</p>
