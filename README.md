@@ -47,8 +47,8 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
-  <a href="https://github.com/CuteXploit/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=CuteXploit&row=2&column=6&margin-w=20&margin-h=20&theme=darkhub" alt="GitHub Trophies">
+  <a href="https://github.com/CuteXploit">
+    <img src="https://hacked-github-stat-trophies.vercel.app/?username=CuteXploit&column=4&rank=SECRET,SSS,SS,S,AAA,AA,A,B&theme=dracula&margin-w=18&margin-h=10" alt="GitHub Trophies">
   </a>
 </p>
 
