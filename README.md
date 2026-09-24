@@ -1,5 +1,5 @@
 <div>
-  <img align="right" width="35%" src="https://i.pinimg.com/originals/48/ca/4d/48ca4d2fa3cdc494668fd73c93e85ba9.gif">
+  <img align="center" width="150%" src="https://i.pinimg.com/originals/48/ca/4d/48ca4d2fa3cdc494668fd73c93e85ba9.gif">
 </div>
 
 <h1 id="-ɪᴍ-cx0r4">💀 ɪ’ᴍ ᴄx0ʀ4.</h1>
