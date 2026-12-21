@@ -6,8 +6,8 @@
 <p><em>Offensive Security Researcher • Web Exploitation • Digital Shadow Walker</em><br></p>
 
 <p align="left">
-I explore the darker corners of the web — specializing in offensive security, system weakness analysis,  
-and underground web behavior. Known across platforms like <strong>Zone-Xsec</strong>, <strong>Zone-H</strong>,  
+I explore the darker corners of the web — specializing in offensive security, system weakness analysis,
+and underground web behavior. Known across platforms like <strong>Zone-Xsec</strong>, <strong>Zone-H</strong>,
 <strong>Defacer.id</strong>, <strong>Haxor</strong>, and <strong>OwnzYou</strong>, where I document digital footprints and research results.
 </p>
 
@@ -20,7 +20,7 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 <li>🕶 Motto: <em>“Break to understand, build to secure.”</em></li>
 </ul>
 <p align="left">
-  <img src="https://komarev.com/ghpvc/?username=CuteXploit&amp;label=System%20Breached&amp;color=8b0000&amp;style=for-the-badge&amp;logo=ghostery" alt="CuteXploit" style="padding-right:20px;">
+  <img src="https://komarev.com/ghpvc/?username=arka1337x&label=System%20Breached&color=8b0000&style=for-the-badge&logo=ghostery" alt="arka1337x" style="padding-right:20px;">
 </p>
 <hr>
 <br>
@@ -55,8 +55,8 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 
 <h2 align="center">🏆 Gɪᴛʜᴜʙ Tʀᴏᴘʜɪᴇs 🏆</h2>
 <p align="center">
-  <a href="https://github.com/CuteXploit">
-    <img src="https://hacked-github-stat-trophies.vercel.app/?username=CuteXploit&column=4&rank=SECRET,SSS,SS,S,AAA,AA,A,B&theme=dracula&margin-w=18&margin-h=10" alt="GitHub Trophies">
+  <a href="https://github.com/arka1337x">
+    <img src="https://hacked-github-stat-trophies.vercel.app/?username=arka1337x&column=4&rank=SECRET,SSS,SS,S,AAA,AA,A,B&theme=dracula&margin-w=18&margin-h=10" alt="GitHub Trophies">
   </a>
 </p>
 
@@ -66,34 +66,35 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
     <td width="50%">
       <h3 align="center"><strong>Gɪᴛʜᴜʙ Sᴛᴀᴛs</strong></h3>
       <p align="center">
-        <a href="https://github.com/CuteXploit">
-          <img align="center" src="https://github-readme-stats.vercel.app/api?username=CuteXploit&amp;count_private=true&amp;show_icons=true&amp;theme=nightowl" alt="GitHub Stats">
+        <a href="https://github.com/arka1337x">
+          <img align="center" src="https://github-readme-stats.vercel.app/api?username=arka1337x&count_private=true&show_icons=true&theme=nightowl" alt="GitHub Stats">
         </a>
       </p>
     </td>
     <td width="50%">
       <h3 align="center"><strong>Sᴛʀᴇᴀᴋ Sᴛᴀᴛs</strong></h3>
-<p align="center">
-  <a href="https://github.com/CuteXploit">
-    <img align="center" src="https://streak-stats.demolab.com/?user=CuteXploit&theme=nightowl" alt="Streak Stats">
-  </a>
-</p>
+      <p align="center">
+        <a href="https://github.com/arka1337x">
+          <img align="center" src="https://streak-stats.demolab.com/?user=arka1337x&theme=nightowl" alt="Streak Stats">
+        </a>
+      </p>
     </td>
   </tr>
   <tr>
     <td width="50%">
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
-<p align="center">
-  <a href="https://github.com/CuteXploit/resetcp">
-    <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=CuteXploit&repo=resetcp&theme=nightowl&show_owner=true&cache_seconds=30" alt="resetcp Project">
-  </a>
-  </p>
+      <p align="center">
+        <!-- Ganti NAMA_REPO dengan nama repo kamu -->
+        <a href="https://github.com/arka1337x/NAMA_REPO">
+          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=arka1337x&repo=NAMA_REPO&theme=nightowl&show_owner=true&cache_seconds=30" alt="Latest Project">
+        </a>
+      </p>
     </td>
     <td width="50%">
       <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
       <p align="center">
-        <a href="https://github.com/CuteXploit">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=CuteXploit&amp;limit=3&amp;theme=nightowl&amp;show_owner=true&amp;combine_all_yearly_contributions=true" alt="Top Repo">
+        <a href="https://github.com/arka1337x">
+          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=arka1337x&limit=3&theme=nightowl&show_owner=true&combine_all_yearly_contributions=true" alt="Top Repo">
         </a>
       </p>
     </td>
@@ -103,27 +104,28 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 
 <h2 align="center">📈 Cᴏɴɴᴇᴄᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=CuteXploit&amp;bg_color=011627&amp;color=79d3c3&amp;line=c792ea&amp;point=ffeb95&amp;area=true&amp;hide_border=false" border-radius="15">
+    <img src="https://github-readme-activity-graph.vercel.app/graph?username=arka1337x&bg_color=011627&color=79d3c3&line=c792ea&point=ffeb95&area=true&hide_border=false" border-radius="15">
 </div>
 <br>
 
-<h2 align="center">🌟 Tʜᴏᴜɢʜ Ted ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
+<h2 align="center">🌟 Tʜᴏᴜɢʜᴛ ᴏғ ᴛʜᴇ Dᴀʏ 🌟</h2>
 <p align="center">
     <img src="https://readme-daily-quotes.vercel.app/api?author=CX0R4&quote=i%20don%E2%80%99t%20break%20systems%E2%80%A6%20i%20just%20show%20them%20what%20fear%20feels%20like.&theme=dark&bg_color=011627&author_color=ffeb95">
 </p>
 <h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
 <div align="center">
-<a href="mailto:h4ppycuteexploit@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="h4ppycuteexploit@gmail.com" style="margin-bottom: 5px;">
+<!-- Ganti dengan email & Instagram kamu -->
+<a href="mailto:EMAIL_KAMU@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="EMAIL_KAMU@gmail.com" style="margin-bottom: 5px;">
 </a>
-<a href="https://www.instagram.com/cx0r4_" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="cx0r4_" style="margin-bottom: 5px;">
+<a href="https://www.instagram.com/USERNAME_IG_KAMU" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="USERNAME_IG_KAMU" style="margin-bottom: 5px;">
 </a>
 </div>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=011627&amp;height=65&amp;section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=011627&height=65&section=footer">
 </p>
 <hr>
-<p>Credit: <a href="https://github.com/CuteXploit">Cx0r4</a></p>
-<p>Last Edited on: 05/06/2026</p>
+<p>Credit: <a href="https://github.com/arka1337x">Cx0r4</a></p>
+<p>Last Edited on: 21/12/2026</p>
