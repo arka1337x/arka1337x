@@ -84,8 +84,8 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
     <td width="50%">
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
-        <a href="https://github.com/arka1337x/resetcp">
-          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=arka1337x&repo=resetcp&theme=nightowl&show_owner=true&cache_seconds=30" alt="resetcp Project">
+        <a href="https://github.com/arka1337x/Kasku">
+          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=arka1337x&repo=KasKu&theme=nightowl&show_owner=true&cache_seconds=30" alt="KasKu Project">
         </a>
       </p>
     </td>
