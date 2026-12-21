@@ -84,9 +84,8 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
     <td width="50%">
       <h3 align="center"><strong>Lᴀᴛᴇsᴛ Pʀᴏᴊᴇᴄᴛ</strong></h3>
       <p align="center">
-        <!-- Ganti NAMA_REPO dengan nama repo kamu -->
-        <a href="https://github.com/arka1337x/NAMA_REPO">
-          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=arka1337x&repo=NAMA_REPO&theme=nightowl&show_owner=true&cache_seconds=30" alt="Latest Project">
+        <a href="https://github.com/arka1337x/resetcp">
+          <img align="center" width="470" src="https://github-readme-stats.vercel.app/api/pin/?username=arka1337x&repo=resetcp&theme=nightowl&show_owner=true&cache_seconds=30" alt="resetcp Project">
         </a>
       </p>
     </td>
@@ -114,12 +113,11 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </p>
 <h2 align="center">🤝 Cᴏɴɴᴇᴄᴛ Wɪᴛʜ Mᴇ 🤝 </h2>
 <div align="center">
-<!-- Ganti dengan email & Instagram kamu -->
-<a href="mailto:EMAIL_KAMU@gmail.com" target="_blank">
-<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="EMAIL_KAMU@gmail.com" style="margin-bottom: 5px;">
+<a href="mailto:h4ppycuteexploit@gmail.com" target="_blank">
+<img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="h4ppycuteexploit@gmail.com" style="margin-bottom: 5px;">
 </a>
-<a href="https://www.instagram.com/USERNAME_IG_KAMU" target="_blank">
-<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="USERNAME_IG_KAMU" style="margin-bottom: 5px;">
+<a href="https://www.instagram.com/cx0r4_" target="_blank">
+<img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="cx0r4_" style="margin-bottom: 5px;">
 </a>
 </div>
 
