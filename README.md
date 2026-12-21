@@ -129,7 +129,7 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </picture>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=011627&height=65&section=footer">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=100&section=footer" alt="Cyan and purple animated footer wave">
 </p>
 <hr>
 <p>Credit: <a href="https://github.com/arka1337x">Cx0r4</a></p>
