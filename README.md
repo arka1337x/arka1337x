@@ -121,11 +121,6 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </a>
 </div>
 
-<h2 align="center">Terminal Session</h2>
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2800&pause=900&color=00FF9C&background=0D1117&center=true&vCenter=true&width=780&height=90&lines=%24+whoami;Security+Researcher;Web+Security+%7C+OSINT;Building+tools+responsibly" alt="Animated terminal typing: whoami, security research, web security and OSINT">
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00C6FF,100:7F00FF&height=100&section=footer" alt="Cyan and purple animated footer wave">
 </p>
