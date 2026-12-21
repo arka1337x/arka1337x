@@ -101,9 +101,9 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </tbody></table>
 <br>
 
-<h2 align="center">📈 Cᴏɴɴᴇᴄᴛɪᴏɴ Gʀᴀᴘʜ 📈</h2>
+<h2 align="center">📈 Cᴏɴᴛʀɪʙᴜᴛɪᴏɴ Aᴄᴛɪᴠɪᴛʏ 📈</h2>
 <div align="center">
-    <img src="https://github-readme-activity-graph.vercel.app/graph?username=arka1337x&bg_color=011627&color=79d3c3&line=c792ea&point=ffeb95&area=true&hide_border=false" border-radius="15">
+    <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=arka1337x&theme=github_dark" alt="GitHub contribution activity graph">
 </div>
 <br>
 
