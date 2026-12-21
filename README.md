@@ -121,6 +121,13 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
 </a>
 </div>
 
+<h2 align="center">Contribution Snake</h2>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arka1337x/arka1337x/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arka1337x/arka1337x/output/github-snake.svg">
+  <img alt="A snake eating my contribution graph" src="https://raw.githubusercontent.com/arka1337x/arka1337x/output/github-snake.svg">
+</picture>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=011627&height=65&section=footer">
 </p>
