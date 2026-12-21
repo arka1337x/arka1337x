@@ -90,10 +90,10 @@ and underground web behavior. Known across platforms like <strong>Zone-Xsec</str
       </p>
     </td>
     <td width="50%">
-      <h3 align="center"><strong>Tᴏᴘ Cᴏɴᴛʀɪʙᴜᴛɪᴏɴs</strong></h3>
+      <h3 align="center"><strong>Tᴏᴘ Lᴀɴɢᴜᴀɢᴇs</strong></h3>
       <p align="center">
         <a href="https://github.com/arka1337x">
-          <img align="center" src="https://github-contributor-stats.vercel.app/api?username=arka1337x&limit=3&theme=nightowl&show_owner=true&combine_all_yearly_contributions=true" alt="Top Repo">
+          <img align="center" src="https://github-readme-stats.vercel.app/api/top-langs/?username=arka1337x&layout=compact&theme=nightowl" alt="Top Languages">
         </a>
       </p>
     </td>
